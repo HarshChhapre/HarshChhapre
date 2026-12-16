@@ -1,0 +1,138 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="270"
+     viewBox="0 0 900 270">
+
+  <title>Areas of Interest</title>
+
+  <defs>
+    <linearGradient id="card" x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221b36"/>
+      <stop offset="100%" stop-color="#100d1c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Four bento cards -->
+  <g fill="url(#card)" stroke="#514366">
+    <rect x="1" y="1" width="439" height="124" rx="12"/>
+    <rect x="460" y="1" width="439" height="124" rx="12"/>
+    <rect x="1" y="145" width="439" height="124" rx="12"/>
+    <rect x="460" y="145" width="439" height="124" rx="12"/>
+  </g>
+
+  <!-- Card 1: AI and ML -->
+  <g transform="translate(25 25)">
+    <g stroke="#a78bfa" stroke-width="1.5" fill="none">
+      <path d="M5 5 L30 18 L5 32 M30 18 L55 5 M30 18 L55 32"/>
+      <g fill="#c4b5fd">
+        <circle cx="5" cy="5" r="4"/>
+        <circle cx="5" cy="32" r="4"/>
+        <circle cx="30" cy="18" r="4"/>
+        <circle cx="55" cy="5" r="4"/>
+        <circle cx="55" cy="32" r="4"/>
+      </g>
+    </g>
+
+    <text x="80" y="20" fill="#ede9fe"
+          font-family="Arial, sans-serif"
+          font-size="20" font-weight="bold">
+      AI &amp; Machine Learning
+    </text>
+
+    <text x="80" y="45" fill="#b5acc8"
+          font-family="Arial, sans-serif"
+          font-size="14">
+      Intelligent systems and applied AI
+    </text>
+
+    <text x="80" y="76" fill="#a78bfa"
+          font-family="monospace" font-size="11">
+      EXPLORE / LEARN / BUILD
+    </text>
+  </g>
+
+  <!-- Card 2: Data Science -->
+  <g transform="translate(485 25)">
+    <g fill="#a78bfa">
+      <rect x="0" y="22" width="10" height="20" rx="2"/>
+      <rect x="16" y="12" width="10" height="30" rx="2"/>
+      <rect x="32" y="0" width="10" height="42" rx="2"/>
+      <rect x="48" y="17" width="10" height="25" rx="2"/>
+    </g>
+
+    <text x="80" y="20" fill="#ede9fe"
+          font-family="Arial, sans-serif"
+          font-size="20" font-weight="bold">
+      Data Science
+    </text>
+
+    <text x="80" y="45" fill="#b5acc8"
+          font-family="Arial, sans-serif"
+          font-size="14">
+      Data analysis and predictive modeling
+    </text>
+
+    <text x="80" y="76" fill="#a78bfa"
+          font-family="monospace" font-size="11">
+      ANALYZE / DISCOVER / INTERPRET
+    </text>
+  </g>
+
+  <!-- Card 3: Software Development -->
+  <g transform="translate(25 169)">
+    <g fill="none" stroke="#a78bfa"
+       stroke-width="3" stroke-linecap="round"
+       stroke-linejoin="round">
+      <path d="M16 4 L0 20 L16 36"/>
+      <path d="M42 4 L58 20 L42 36"/>
+      <path d="M35 0 L23 40"/>
+    </g>
+
+    <text x="80" y="20" fill="#ede9fe"
+          font-family="Arial, sans-serif"
+          font-size="20" font-weight="bold">
+      Software Development
+    </text>
+
+    <text x="80" y="45" fill="#b5acc8"
+          font-family="Arial, sans-serif"
+          font-size="14">
+      Building practical software solutions
+    </text>
+
+    <text x="80" y="76" fill="#a78bfa"
+          font-family="monospace" font-size="11">
+      DESIGN / DEVELOP / IMPROVE
+    </text>
+  </g>
+
+  <!-- Card 4: DSA -->
+  <g transform="translate(485 169)">
+    <g fill="none" stroke="#a78bfa" stroke-width="2">
+      <path d="M28 5 V18 M10 18 H46
+               M10 18 V32 M46 18 V32"/>
+      <rect x="20" y="0" width="16" height="12" rx="3"/>
+      <rect x="2" y="32" width="16" height="12" rx="3"/>
+      <rect x="38" y="32" width="16" height="12" rx="3"/>
+    </g>
+
+    <text x="80" y="20" fill="#ede9fe"
+          font-family="Arial, sans-serif"
+          font-size="20" font-weight="bold">
+      Data Structures &amp; Algorithms
+    </text>
+
+    <text x="80" y="45" fill="#b5acc8"
+          font-family="Arial, sans-serif"
+          font-size="14">
+      Algorithms and problem solving
+    </text>
+
+    <text x="80" y="76" fill="#a78bfa"
+          font-family="monospace" font-size="11">
+      THINK / SOLVE / OPTIMIZE
+    </text>
+  </g>
+
+</svg>

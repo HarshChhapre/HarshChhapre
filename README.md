@@ -19,15 +19,41 @@ Here are some ideas to get you started:
 <div align="center">
 
   <img src="./assets/banner.svg"
-       alt="Harsh Chhapre - Developer Workspace"
+       alt="Harsh Chhapre - Developer Portfolio"
        width="100%" />
 
 </div>
 
 ## About Me
 
-Aspiring developer exploring Artificial Intelligence,
-Machine Learning, Data Science and Software Development.
+<img align="right"
+     src="./assets/logo.svg"
+     width="110"
+     alt="HC Personal Logo" />
 
-Passionate about learning new technologies, solving
-problems and building practical projects.
+I am an aspiring developer with interests in Artificial
+Intelligence, Machine Learning, Data Science and
+Software Development.
+
+<!-- I enjoy exploring new technologies, solving problems
+and building practical projects that turn ideas into
+working solutions. -->
+
+My current focus is strengthening my technical
+fundamentals while gaining hands-on development experience.
+
+<br clear="all" />
+
+---
+
+## Areas of Interest
+
+<div align="center">
+
+  <img src="./assets/interests.svg"
+       alt="AI, Data Science, Software Development and DSA"
+       width="100%" />
+
+</div>
+
+---
