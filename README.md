@@ -57,3 +57,21 @@ fundamentals while gaining hands-on development experience.
 </div>
 
 ---
+
+## Technical Toolkit
+
+<div align="center">
+
+  <img src="./assets/toolkit.svg"
+       alt="Programming languages, AI and ML, Data Science,
+       Web Development, Databases and Development Tools"
+       width="100%" />
+
+</div>
+
+<sub>Technology icons sourced from
+<a href="https://github.com/devicons/devicon">Devicon</a>.
+Custom layout generated using Python.</sub>
+
+---
+
