@@ -14,3 +14,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+<div align="center">
+
+  <img src="./assets/banner.svg"
+       alt="Harsh Chhapre - Developer Workspace"
+       width="100%" />
+
+</div>
+
+## About Me
+
+Aspiring developer exploring Artificial Intelligence,
+Machine Learning, Data Science and Software Development.
+
+Passionate about learning new technologies, solving
+problems and building practical projects.
