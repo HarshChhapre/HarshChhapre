@@ -75,21 +75,6 @@ Custom layout generated using Python.</sub>
 
 ---
 
-
-## Featured Projects
-
-<div align="center">
-
-  <a href="https://github.com/HarshChhapre/DocVision-RAG">
-    <img src="./assets/projects/docvision.svg"
-         alt="DocVision-RAG - Visual Document Intelligence"
-         width="100%" />
-  </a>
-
-</div>
-
----
-
 ## Featured Projects
 
 <div align="center">
