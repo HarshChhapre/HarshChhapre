@@ -89,3 +89,43 @@ Custom layout generated using Python.</sub>
 </div>
 
 ---
+
+## Featured Projects
+
+<div align="center">
+
+  <a href="https://github.com/HarshChhapre/DocVision-RAG">
+    <img src="./assets/projects/docvision.svg"
+         alt="DocVision-RAG"
+         width="100%" />
+  </a>
+
+</div>
+
+<div align="center">
+
+  <a href="https://github.com/HarshChhapre/NeuroRoute">
+    <img src="./assets/projects/neuroroute.svg"
+         alt="NeuroRoute"
+         width="49%" />
+  </a>
+  <a href="https://github.com/HarshChhapre/Machine-Learning-Project">
+    <img src="./assets/projects/machine-learning.svg"
+         alt="Machine Learning Project"
+         width="49%" />
+  </a>
+
+  <a href="https://github.com/HarshChhapre/Server-client-Chat-System">
+    <img src="./assets/projects/server-client-chat.svg"
+         alt="Server-Client Chat System"
+         width="49%" />
+  </a>
+  <a href="https://github.com/HarshChhapre/Video-Chat-System">
+    <img src="./assets/projects/video-chat.svg"
+         alt="Video Chat System"
+         width="49%" />
+  </a>
+
+</div>
+
+---

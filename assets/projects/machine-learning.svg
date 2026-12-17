@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="440" height="230"
+        viewBox="0 0 440 230">
+
+        <title>Machine Learning Project</title>
+
+        <defs>
+            <linearGradient id="bg"
+                x1="0%" y1="0%"
+                x2="100%" y2="100%">
+
+                <stop offset="0%"
+                    stop-color="#221b36"/>
+
+                <stop offset="100%"
+                    stop-color="#100d1c"/>
+
+            </linearGradient>
+        </defs>
+
+        <!-- Card background -->
+        <rect x="1" y="1"
+            width="438" height="228"
+            rx="12"
+            fill="url(#bg)"
+            stroke="#514366"/>
+
+        <!-- Category -->
+        <circle cx="22" cy="24" r="3"
+            fill="#a78bfa"/>
+
+        <text x="34" y="28"
+            font-family="monospace"
+            font-size="10"
+            letter-spacing="1"
+            fill="#a78bfa">
+            MACHINE LEARNING
+        </text>
+
+        <!-- Project title -->
+        <text x="20" y="76"
+            font-family="Arial, sans-serif"
+            font-size="24"
+            font-weight="bold"
+            fill="#ede9fe">
+            Machine Learning Project
+        </text>
+
+        <!-- Custom icon -->
+        <g transform="translate(365 18) scale(0.9)"
+            stroke="#a78bfa"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none">
+            
+        <path d="M25 8 C15 -4 2 8 8 19
+                 C-3 25 2 40 13 39
+                 C12 51 25 53 25 40
+                 C25 53 38 51 37 39
+                 C48 40 53 25 42 19
+                 C48 8 35 -4 25 8 Z"/>
+        <path d="M25 8 V40
+                 M8 19 L17 24
+                 M42 19 L33 24
+                 M13 39 L18 32
+                 M37 39 L32 32"/>
+    
+        </g>
+
+        <!-- Description -->
+        <g font-family="Arial, sans-serif"
+            font-size="14"
+            fill="#b5acc8">
+
+            <text x="20" y="110">Exploring practical applications</text>
+            <text x="20" y="132">of machine learning techniques.</text>
+
+        </g>
+
+        <!-- Divider -->
+        <path d="M20 153 H420"
+            stroke="#514366"/>
+
+        <!-- Technology or domain -->
+        <text x="20" y="179"
+            font-family="monospace"
+            font-size="11"
+            fill="#c4b5fd">
+            Machine Learning
+        </text>
+
+        <!-- Link indicator -->
+        <text x="420" y="210"
+            text-anchor="end"
+            font-family="monospace"
+            font-size="11"
+            fill="#a78bfa">
+            VIEW PROJECT &#8599;
+        </text>
+
+    </svg>
